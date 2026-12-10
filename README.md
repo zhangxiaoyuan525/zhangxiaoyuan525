@@ -7,6 +7,10 @@ Statistics student at the **University of British Columbia** (BSc, expected Apri
 - 🎯 Looking for **data science, ML and analytics** internships and new-grad roles
 - 📍 Vancouver, BC
 
+## 📄 Publications
+
+- Q. Chen et al. (incl. **X. Zhang**). [*Comparing Automated Text-Matching and Natural Language Processing Approaches for Food Substitution Modelling under a Nutrient Profile Model*](https://cdn.nutrition.org/article/S2475-2991(26)01971-2/fulltext). **Current Developments in Nutrition**, 2026.
+
 ## 🛠 Toolkit
 
 - **Languages:** Python · R · SQL · Java
