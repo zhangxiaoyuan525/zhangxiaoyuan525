@@ -9,10 +9,10 @@ Statistics student at the **University of British Columbia** (BSc, expected Apri
 
 ## 🛠 Toolkit
 
-**Languages:** Python · R · SQL · Java
-**Data & ML:** pandas · scikit-learn · PyTorch · Hugging Face · spaCy · Sentence-BERT
-**Big data:** PySpark · Databricks · ETL pipelines
-**Statistics:** regression · bootstrap and Wilson intervals · clustering · experimental design
+- **Languages:** Python · R · SQL · Java
+- **Data & ML:** pandas · scikit-learn · PyTorch · Hugging Face · spaCy · Sentence-BERT
+- **Big data:** PySpark · Databricks · ETL pipelines
+- **Statistics:** regression · bootstrap and Wilson intervals · clustering · experimental design
 
 ## 📌 Featured projects
 
